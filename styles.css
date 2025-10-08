@@ -1,0 +1,67 @@
+body{
+  background-color: rosybrown;
+}
+
+.main-list{
+  border-radius: 20px;
+  margin-top: 20px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-bottom: 20px;
+  padding-top: 8px;
+  width: 60%;
+  text-align: center;
+  background-color: antiquewhite;
+}
+.todo-list{
+  margin-left: auto;
+  margin-right: auto;
+  width: 500px;
+  padding: 0;
+  list-style: none;
+}
+.todo-list > li{
+  margin: 15px auto;
+  border: 2px ridge #333;
+  border-radius: 10px;
+  padding: 42px;
+  width: 70%;
+  background-color: beige;
+  display: block; 
+  position: relative; 
+  text-align: left; 
+}
+
+.todo-list > li > input[type="checkbox"] {
+  margin-top: -1px; 
+  margin-left: -20px; 
+  margin-right: 5px; 
+}
+
+.sub-item {
+  margin-top: 10px; 
+  margin-left: 4px;
+  padding: 0;
+  list-style: none;
+}
+.sub-item li {
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+.sub-item-link{
+  text-decoration: none;
+  color: blue;
+}
+.sub-item-link:hover{
+  color: crimson;
+}
+.sub-item-link:focus {
+  outline: 3px solid orange;
+}
+.sub-item-link:active {
+  color: green;
+}
+.sub-item-link:visited {
+  color: purple;
+}
